@@ -1,0 +1,3 @@
+C:/Users/Admin/CLionProjects/bai10/cmake-build-debug/CMakeFiles/bai10_.dir
+C:/Users/Admin/CLionProjects/bai10/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Admin/CLionProjects/bai10/cmake-build-debug/CMakeFiles/rebuild_cache.dir
